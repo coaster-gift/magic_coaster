@@ -230,7 +230,7 @@ a { color: var(--green); text-underline-offset: .22em; }
   .filters { gap: .2rem; margin-bottom: .65rem; }
   .filters button { padding-inline: .36rem; }
   .recipe summary {
-    grid-template-columns: clamp(84px, 27vw, 116px) minmax(0, 1fr) auto;
+    grid-template-columns: clamp(76px, 23vw, 100px) minmax(0, 1fr) auto;
     gap: .25rem .65rem;
     padding: .64rem .1rem;
   }
