@@ -1,6 +1,6 @@
 const filters = document.querySelector('.filters');
 const filterButtons = [...filters.querySelectorAll('button[data-filter]')];
-const recipes = [...document.querySelectorAll('.recipe')];
+const recipes = [...document.querySelectorAll('.recipe[data-categories]')];
 const recipeCount = document.querySelector('.recipe-count');
 
 function selectFilter(button) {
